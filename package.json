@@ -1,0 +1,35 @@
+{
+  "name": "pi-compact-to-disk",
+  "version": "0.1.0",
+  "description": "Pi coding agent extension that saves /compact handoff summaries to disk.",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Khady/pi-compact-to-disk.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Khady/pi-compact-to-disk/issues"
+  },
+  "homepage": "https://github.com/Khady/pi-compact-to-disk#readme",
+  "type": "module",
+  "keywords": [
+    "pi-package",
+    "pi-extension",
+    "pi",
+    "compact",
+    "compaction"
+  ],
+  "license": "AGPL-3.0-or-later",
+  "files": [
+    "extensions",
+    "README.md",
+    "LICENSE"
+  ],
+  "peerDependencies": {
+    "@earendil-works/pi-coding-agent": "*"
+  },
+  "pi": {
+    "extensions": [
+      "./extensions"
+    ]
+  }
+}
